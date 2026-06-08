@@ -1,0 +1,12 @@
+{
+  "markets": 285,
+  "total_fills": 7328,
+  "total_pnl": 579.5371110121769,
+  "total_fees": 4.110912000000001,
+  "gross_pnl": 583.6480230121768,
+  "win_rate": 0.5087719298245614,
+  "avg_pnl_per_market": 2.033463547411147,
+  "avg_pair_cost": 0.9501823932521469,
+  "avg_fills_per_market": 25.712280701754388,
+  "trader_pnl": null
+}

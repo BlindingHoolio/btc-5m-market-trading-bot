@@ -1,0 +1,2567 @@
+[
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9095,
+    "pnl": 2.4482,
+    "slug": "btc-updown-5m-1780092000",
+    "total_cost": 24.61,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9776,
+    "pnl": -0.0899,
+    "slug": "btc-updown-5m-1780092300",
+    "total_cost": 306.7,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9798,
+    "pnl": -0.1032,
+    "slug": "btc-updown-5m-1780092600",
+    "total_cost": 296.71,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9521,
+    "pnl": -1.4965,
+    "slug": "btc-updown-5m-1780092900",
+    "total_cost": 21.5,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9872,
+    "pnl": 0.3471,
+    "slug": "btc-updown-5m-1780093200",
+    "total_cost": 26.71,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9786,
+    "pnl": -2.6842,
+    "slug": "btc-updown-5m-1780093500",
+    "total_cost": 89.29,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9595,
+    "pnl": 2.2917,
+    "slug": "btc-updown-5m-1780093800",
+    "total_cost": 54.32,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.951,
+    "pnl": 1.6058,
+    "slug": "btc-updown-5m-1780094100",
+    "total_cost": 135.41,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9795,
+    "pnl": 6.2741,
+    "slug": "btc-updown-5m-1780094400",
+    "total_cost": 300.33,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9625,
+    "pnl": 7.3949,
+    "slug": "btc-updown-5m-1780094700",
+    "total_cost": 189.62,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9791,
+    "pnl": -3.326,
+    "slug": "btc-updown-5m-1780095000",
+    "total_cost": 30.38,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780095300",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.983,
+    "pnl": 1.4704,
+    "slug": "btc-updown-5m-1780095600",
+    "total_cost": 85.14,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9783,
+    "pnl": 17.2237,
+    "slug": "btc-updown-5m-1780095900",
+    "total_cost": 299.39,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.974,
+    "pnl": -1.6547,
+    "slug": "btc-updown-5m-1780096200",
+    "total_cost": 298.26,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9791,
+    "pnl": 4.9413,
+    "slug": "btc-updown-5m-1780096500",
+    "total_cost": 231.67,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9468,
+    "pnl": -3.144,
+    "slug": "btc-updown-5m-1780096800",
+    "total_cost": 49.75,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.0345,
+    "pnl": -0.9803,
+    "slug": "btc-updown-5m-1780097100",
+    "total_cost": 20.69,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9525,
+    "pnl": 6.0213,
+    "slug": "btc-updown-5m-1780097400",
+    "total_cost": 310.59,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9701,
+    "pnl": 1.9892,
+    "slug": "btc-updown-5m-1780097700",
+    "total_cost": 64.62,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9826,
+    "pnl": -1.3529,
+    "slug": "btc-updown-5m-1780098000",
+    "total_cost": 21.35,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9779,
+    "pnl": 9.8038,
+    "slug": "btc-updown-5m-1780098300",
+    "total_cost": 197.21,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.029,
+    "pnl": -0.9193,
+    "slug": "btc-updown-5m-1780098600",
+    "total_cost": 20.58,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9778,
+    "pnl": 0.8326,
+    "slug": "btc-updown-5m-1780098900",
+    "total_cost": 195.76,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9344,
+    "pnl": -3.8887,
+    "slug": "btc-updown-5m-1780099200",
+    "total_cost": 40.5,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.976,
+    "pnl": -4.0333,
+    "slug": "btc-updown-5m-1780099500",
+    "total_cost": 270.64,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9768,
+    "pnl": -1.0342,
+    "slug": "btc-updown-5m-1780099800",
+    "total_cost": 127.64,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9661,
+    "pnl": 5.9864,
+    "slug": "btc-updown-5m-1780100100",
+    "total_cost": 170.62,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9758,
+    "pnl": 6.2014,
+    "slug": "btc-updown-5m-1780100400",
+    "total_cost": 250.41,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9798,
+    "pnl": 2.3555,
+    "slug": "btc-updown-5m-1780100700",
+    "total_cost": 114.25,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.4245,
+    "pnl": -8.49,
+    "slug": "btc-updown-5m-1780101000",
+    "total_cost": 8.49,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9787,
+    "pnl": -2.5876,
+    "slug": "btc-updown-5m-1780101300",
+    "total_cost": 109.2,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9793,
+    "pnl": 9.0949,
+    "slug": "btc-updown-5m-1780101600",
+    "total_cost": 117.51,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.99,
+    "pnl": 0.8692,
+    "slug": "btc-updown-5m-1780101900",
+    "total_cost": 85.74,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9786,
+    "pnl": 13.4269,
+    "slug": "btc-updown-5m-1780102200",
+    "total_cost": 353.58,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9788,
+    "pnl": 11.7168,
+    "slug": "btc-updown-5m-1780102500",
+    "total_cost": 204.89,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.983,
+    "pnl": 1.1829,
+    "slug": "btc-updown-5m-1780102800",
+    "total_cost": 68.35,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9783,
+    "pnl": -3.3227,
+    "slug": "btc-updown-5m-1780103100",
+    "total_cost": 320.33,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9743,
+    "pnl": 18.7681,
+    "slug": "btc-updown-5m-1780103400",
+    "total_cost": 338.24,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9664,
+    "pnl": -2.3705,
+    "slug": "btc-updown-5m-1780103700",
+    "total_cost": 258.98,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.0145,
+    "pnl": -0.6356,
+    "slug": "btc-updown-5m-1780104000",
+    "total_cost": 20.29,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9738,
+    "pnl": -1.3558,
+    "slug": "btc-updown-5m-1780104300",
+    "total_cost": 147.96,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9601,
+    "pnl": 19.7156,
+    "slug": "btc-updown-5m-1780104600",
+    "total_cost": 357.3,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.979,
+    "pnl": 2.0303,
+    "slug": "btc-updown-5m-1780104900",
+    "total_cost": 94.58,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9722,
+    "pnl": 0.7337,
+    "slug": "btc-updown-5m-1780105200",
+    "total_cost": 118.8,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9749,
+    "pnl": -1.2209,
+    "slug": "btc-updown-5m-1780105500",
+    "total_cost": 100.75,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9788,
+    "pnl": 1.4116,
+    "slug": "btc-updown-5m-1780105800",
+    "total_cost": 65.2,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9797,
+    "pnl": -2.3301,
+    "slug": "btc-updown-5m-1780106100",
+    "total_cost": 269.34,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9736,
+    "pnl": -1.6801,
+    "slug": "btc-updown-5m-1780106400",
+    "total_cost": 58.29,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9893,
+    "pnl": 0.6082,
+    "slug": "btc-updown-5m-1780106700",
+    "total_cost": 56.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9793,
+    "pnl": 5.0319,
+    "slug": "btc-updown-5m-1780107000",
+    "total_cost": 238.03,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9652,
+    "pnl": 1.9719,
+    "slug": "btc-updown-5m-1780107300",
+    "total_cost": 54.64,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9785,
+    "pnl": -1.1475,
+    "slug": "btc-updown-5m-1780107600",
+    "total_cost": 138.16,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.975,
+    "pnl": -0.8548,
+    "slug": "btc-updown-5m-1780107900",
+    "total_cost": 147.44,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.3805,
+    "pnl": -7.61,
+    "slug": "btc-updown-5m-1780108200",
+    "total_cost": 7.61,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9749,
+    "pnl": 17.82,
+    "slug": "btc-updown-5m-1780108500",
+    "total_cost": 298.79,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9688,
+    "pnl": 1.7366,
+    "slug": "btc-updown-5m-1780108800",
+    "total_cost": 214.87,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9732,
+    "pnl": 18.487,
+    "slug": "btc-updown-5m-1780109100",
+    "total_cost": 301.04,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9779,
+    "pnl": -1.2783,
+    "slug": "btc-updown-5m-1780109400",
+    "total_cost": 28.34,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9787,
+    "pnl": -0.8696,
+    "slug": "btc-updown-5m-1780109700",
+    "total_cost": 197.48,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9795,
+    "pnl": 10.5349,
+    "slug": "btc-updown-5m-1780110000",
+    "total_cost": 216.07,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9758,
+    "pnl": 4.4806,
+    "slug": "btc-updown-5m-1780110300",
+    "total_cost": 322.53,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9791,
+    "pnl": -1.4737,
+    "slug": "btc-updown-5m-1780110600",
+    "total_cost": 98.08,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9785,
+    "pnl": -2.9385,
+    "slug": "btc-updown-5m-1780110900",
+    "total_cost": 30.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9737,
+    "pnl": 8.6067,
+    "slug": "btc-updown-5m-1780111200",
+    "total_cost": 318.4,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9587,
+    "pnl": 1.9245,
+    "slug": "btc-updown-5m-1780111500",
+    "total_cost": 44.68,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9773,
+    "pnl": -1.595,
+    "slug": "btc-updown-5m-1780111800",
+    "total_cost": 98.2,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9798,
+    "pnl": 1.6324,
+    "slug": "btc-updown-5m-1780112100",
+    "total_cost": 224.98,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9795,
+    "pnl": 2.8896,
+    "slug": "btc-updown-5m-1780112400",
+    "total_cost": 213.72,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9717,
+    "pnl": -0.4544,
+    "slug": "btc-updown-5m-1780112700",
+    "total_cost": 299.98,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9822,
+    "pnl": -0.7071,
+    "slug": "btc-updown-5m-1780113000",
+    "total_cost": 20.71,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780113300",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9794,
+    "pnl": 0.6804,
+    "slug": "btc-updown-5m-1780113600",
+    "total_cost": 298.85,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9756,
+    "pnl": -3.1894,
+    "slug": "btc-updown-5m-1780113900",
+    "total_cost": 23.19,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9288,
+    "pnl": -3.7119,
+    "slug": "btc-updown-5m-1780114200",
+    "total_cost": 30.77,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.366,
+    "pnl": -7.32,
+    "slug": "btc-updown-5m-1780114500",
+    "total_cost": 7.32,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9776,
+    "pnl": 2.4985,
+    "slug": "btc-updown-5m-1780114800",
+    "total_cost": 294.11,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9784,
+    "pnl": 0.4163,
+    "slug": "btc-updown-5m-1780115100",
+    "total_cost": 226.19,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9759,
+    "pnl": -1.8299,
+    "slug": "btc-updown-5m-1780115400",
+    "total_cost": 88.44,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.966,
+    "pnl": 23.7499,
+    "slug": "btc-updown-5m-1780115700",
+    "total_cost": 363.26,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9772,
+    "pnl": 9.4313,
+    "slug": "btc-updown-5m-1780116000",
+    "total_cost": 167.18,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9752,
+    "pnl": -0.7783,
+    "slug": "btc-updown-5m-1780116300",
+    "total_cost": 300.31,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9781,
+    "pnl": 4.5213,
+    "slug": "btc-updown-5m-1780116600",
+    "total_cost": 202.09,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.955,
+    "pnl": -2.3569,
+    "slug": "btc-updown-5m-1780116900",
+    "total_cost": 65.42,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.979,
+    "pnl": 0.2889,
+    "slug": "btc-updown-5m-1780117200",
+    "total_cost": 296.32,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.3745,
+    "pnl": -7.49,
+    "slug": "btc-updown-5m-1780117500",
+    "total_cost": 7.49,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9771,
+    "pnl": 16.5679,
+    "slug": "btc-updown-5m-1780117800",
+    "total_cost": 300.04,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9778,
+    "pnl": -0.5648,
+    "slug": "btc-updown-5m-1780118100",
+    "total_cost": 187.17,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9613,
+    "pnl": 22.6659,
+    "slug": "btc-updown-5m-1780118400",
+    "total_cost": 334.35,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9782,
+    "pnl": 1.4373,
+    "slug": "btc-updown-5m-1780118700",
+    "total_cost": 305.57,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9783,
+    "pnl": -1.8567,
+    "slug": "btc-updown-5m-1780119000",
+    "total_cost": 98.47,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.986,
+    "pnl": 0.28,
+    "slug": "btc-updown-5m-1780119300",
+    "total_cost": 19.72,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9896,
+    "pnl": 0.7951,
+    "slug": "btc-updown-5m-1780119600",
+    "total_cost": 75.81,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9774,
+    "pnl": -0.7894,
+    "slug": "btc-updown-5m-1780119900",
+    "total_cost": 20.79,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9785,
+    "pnl": -2.2718,
+    "slug": "btc-updown-5m-1780120200",
+    "total_cost": 98.88,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9748,
+    "pnl": 3.1667,
+    "slug": "btc-updown-5m-1780120500",
+    "total_cost": 303.84,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9673,
+    "pnl": 16.2576,
+    "slug": "btc-updown-5m-1780120800",
+    "total_cost": 330.75,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9776,
+    "pnl": 17.3724,
+    "slug": "btc-updown-5m-1780121100",
+    "total_cost": 315.69,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9739,
+    "pnl": 8.6736,
+    "slug": "btc-updown-5m-1780121400",
+    "total_cost": 127.94,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.974,
+    "pnl": 0.8291,
+    "slug": "btc-updown-5m-1780121700",
+    "total_cost": 176.18,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9775,
+    "pnl": 1.1463,
+    "slug": "btc-updown-5m-1780122000",
+    "total_cost": 105.46,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9777,
+    "pnl": 1.9298,
+    "slug": "btc-updown-5m-1780122300",
+    "total_cost": 84.68,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.974,
+    "pnl": -2.5667,
+    "slug": "btc-updown-5m-1780122600",
+    "total_cost": 59.18,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9735,
+    "pnl": 1.9657,
+    "slug": "btc-updown-5m-1780122900",
+    "total_cost": 304.64,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9712,
+    "pnl": 1.6304,
+    "slug": "btc-updown-5m-1780123200",
+    "total_cost": 54.98,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9769,
+    "pnl": -0.6389,
+    "slug": "btc-updown-5m-1780123500",
+    "total_cost": 297.25,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9543,
+    "pnl": 1.2353,
+    "slug": "btc-updown-5m-1780123800",
+    "total_cost": 25.82,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9893,
+    "pnl": 0.6035,
+    "slug": "btc-updown-5m-1780124100",
+    "total_cost": 56.01,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9725,
+    "pnl": -3.4766,
+    "slug": "btc-updown-5m-1780124400",
+    "total_cost": 70.09,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9792,
+    "pnl": 0.0408,
+    "slug": "btc-updown-5m-1780124700",
+    "total_cost": 136.57,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9785,
+    "pnl": 18.8363,
+    "slug": "btc-updown-5m-1780125000",
+    "total_cost": 297.77,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9792,
+    "pnl": 0.7624,
+    "slug": "btc-updown-5m-1780125300",
+    "total_cost": 35.85,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9723,
+    "pnl": -1.1841,
+    "slug": "btc-updown-5m-1780125600",
+    "total_cost": 21.18,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.016,
+    "pnl": -0.575,
+    "slug": "btc-updown-5m-1780125900",
+    "total_cost": 20.32,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.3475,
+    "pnl": -6.95,
+    "slug": "btc-updown-5m-1780126200",
+    "total_cost": 6.95,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780126500",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9833,
+    "pnl": 1.2818,
+    "slug": "btc-updown-5m-1780126800",
+    "total_cost": 75.33,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9789,
+    "pnl": 4.2167,
+    "slug": "btc-updown-5m-1780127100",
+    "total_cost": 195.31,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9638,
+    "pnl": -0.9416,
+    "slug": "btc-updown-5m-1780127400",
+    "total_cost": 87.55,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9737,
+    "pnl": 0.301,
+    "slug": "btc-updown-5m-1780127700",
+    "total_cost": 216.31,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9682,
+    "pnl": 20.3463,
+    "slug": "btc-updown-5m-1780128000",
+    "total_cost": 296.26,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9732,
+    "pnl": -2.2437,
+    "slug": "btc-updown-5m-1780128300",
+    "total_cost": 298.85,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9778,
+    "pnl": -1.7422,
+    "slug": "btc-updown-5m-1780128600",
+    "total_cost": 128.35,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9777,
+    "pnl": 0.1763,
+    "slug": "btc-updown-5m-1780128900",
+    "total_cost": 126.43,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.973,
+    "pnl": -2.0572,
+    "slug": "btc-updown-5m-1780129200",
+    "total_cost": 298.67,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9764,
+    "pnl": 5.8276,
+    "slug": "btc-updown-5m-1780129500",
+    "total_cost": 240.78,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9799,
+    "pnl": -3.2706,
+    "slug": "btc-updown-5m-1780129800",
+    "total_cost": 299.88,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9773,
+    "pnl": 3.1022,
+    "slug": "btc-updown-5m-1780130100",
+    "total_cost": 133.51,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9758,
+    "pnl": 22.048,
+    "slug": "btc-updown-5m-1780130400",
+    "total_cost": 274.56,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9794,
+    "pnl": 6.3263,
+    "slug": "btc-updown-5m-1780130700",
+    "total_cost": 300.28,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9255,
+    "pnl": 2.0165,
+    "slug": "btc-updown-5m-1780131000",
+    "total_cost": 25.04,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9747,
+    "pnl": 18.1443,
+    "slug": "btc-updown-5m-1780131300",
+    "total_cost": 298.46,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9681,
+    "pnl": 25.2772,
+    "slug": "btc-updown-5m-1780131600",
+    "total_cost": 361.73,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9131,
+    "pnl": 2.3518,
+    "slug": "btc-updown-5m-1780131900",
+    "total_cost": 24.71,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9675,
+    "pnl": 1.1258,
+    "slug": "btc-updown-5m-1780132200",
+    "total_cost": 295.48,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.979,
+    "pnl": 11.1932,
+    "slug": "btc-updown-5m-1780132500",
+    "total_cost": 215.82,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9772,
+    "pnl": 1.0544,
+    "slug": "btc-updown-5m-1780132800",
+    "total_cost": 288.48,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9695,
+    "pnl": 6.5666,
+    "slug": "btc-updown-5m-1780133100",
+    "total_cost": 360.44,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9284,
+    "pnl": -3.7037,
+    "slug": "btc-updown-5m-1780133400",
+    "total_cost": 40.31,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.977,
+    "pnl": -2.8603,
+    "slug": "btc-updown-5m-1780133700",
+    "total_cost": 69.47,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.0215,
+    "pnl": -0.7726,
+    "slug": "btc-updown-5m-1780134000",
+    "total_cost": 20.43,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9774,
+    "pnl": -0.2354,
+    "slug": "btc-updown-5m-1780134300",
+    "total_cost": 217.25,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.4045,
+    "pnl": -8.09,
+    "slug": "btc-updown-5m-1780134600",
+    "total_cost": 8.09,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9777,
+    "pnl": 18.1713,
+    "slug": "btc-updown-5m-1780134900",
+    "total_cost": 298.44,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9588,
+    "pnl": 9.863,
+    "slug": "btc-updown-5m-1780135200",
+    "total_cost": 136.75,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9638,
+    "pnl": 6.0246,
+    "slug": "btc-updown-5m-1780135500",
+    "total_cost": 160.58,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.969,
+    "pnl": 8.3148,
+    "slug": "btc-updown-5m-1780135800",
+    "total_cost": 148.29,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9783,
+    "pnl": -1.8794,
+    "slug": "btc-updown-5m-1780136100",
+    "total_cost": 328.89,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9732,
+    "pnl": 1.5198,
+    "slug": "btc-updown-5m-1780136400",
+    "total_cost": 55.09,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.0275,
+    "pnl": -0.858,
+    "slug": "btc-updown-5m-1780136700",
+    "total_cost": 20.55,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9785,
+    "pnl": 11.9458,
+    "slug": "btc-updown-5m-1780137000",
+    "total_cost": 315.07,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9785,
+    "pnl": 17.8113,
+    "slug": "btc-updown-5m-1780137300",
+    "total_cost": 298.8,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9788,
+    "pnl": 2.9261,
+    "slug": "btc-updown-5m-1780137600",
+    "total_cost": 296.6,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9761,
+    "pnl": 0.7883,
+    "slug": "btc-updown-5m-1780137900",
+    "total_cost": 195.82,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9712,
+    "pnl": 5.1036,
+    "slug": "btc-updown-5m-1780138200",
+    "total_cost": 171.91,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9777,
+    "pnl": 9.8041,
+    "slug": "btc-updown-5m-1780138500",
+    "total_cost": 156.8,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9761,
+    "pnl": 3.1663,
+    "slug": "btc-updown-5m-1780138800",
+    "total_cost": 223.44,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9804,
+    "pnl": -1.7176,
+    "slug": "btc-updown-5m-1780139100",
+    "total_cost": 21.72,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9797,
+    "pnl": 0.3944,
+    "slug": "btc-updown-5m-1780139400",
+    "total_cost": 176.21,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9776,
+    "pnl": -1.5804,
+    "slug": "btc-updown-5m-1780139700",
+    "total_cost": 148.19,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9748,
+    "pnl": -2.227,
+    "slug": "btc-updown-5m-1780140000",
+    "total_cost": 301.76,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9253,
+    "pnl": 2.7331,
+    "slug": "btc-updown-5m-1780140300",
+    "total_cost": 33.88,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9775,
+    "pnl": 1.5014,
+    "slug": "btc-updown-5m-1780140600",
+    "total_cost": 65.11,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9787,
+    "pnl": -1.026,
+    "slug": "btc-updown-5m-1780140900",
+    "total_cost": 57.64,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9793,
+    "pnl": 0.5938,
+    "slug": "btc-updown-5m-1780141200",
+    "total_cost": 156.02,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9662,
+    "pnl": 0.8374,
+    "slug": "btc-updown-5m-1780141500",
+    "total_cost": 295.77,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9664,
+    "pnl": 1.2293,
+    "slug": "btc-updown-5m-1780141800",
+    "total_cost": 35.38,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9793,
+    "pnl": 3.2486,
+    "slug": "btc-updown-5m-1780142100",
+    "total_cost": 153.36,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9588,
+    "pnl": 2.9529,
+    "slug": "btc-updown-5m-1780142400",
+    "total_cost": 193.66,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.0205,
+    "pnl": -0.7664,
+    "slug": "btc-updown-5m-1780142700",
+    "total_cost": 20.41,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780143000",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9879,
+    "pnl": 1.0484,
+    "slug": "btc-updown-5m-1780143300",
+    "total_cost": 85.56,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9737,
+    "pnl": 1.7548,
+    "slug": "btc-updown-5m-1780143600",
+    "total_cost": 64.85,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9674,
+    "pnl": 2.8219,
+    "slug": "btc-updown-5m-1780143900",
+    "total_cost": 83.79,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.4045,
+    "pnl": -8.09,
+    "slug": "btc-updown-5m-1780144200",
+    "total_cost": 8.09,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.993,
+    "pnl": 0.14,
+    "slug": "btc-updown-5m-1780144500",
+    "total_cost": 19.86,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780144800",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9797,
+    "pnl": 1.1484,
+    "slug": "btc-updown-5m-1780145100",
+    "total_cost": 55.46,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9794,
+    "pnl": -1.6216,
+    "slug": "btc-updown-5m-1780145400",
+    "total_cost": 48.23,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9759,
+    "pnl": -0.5962,
+    "slug": "btc-updown-5m-1780146000",
+    "total_cost": 150.13,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9793,
+    "pnl": -1.0429,
+    "slug": "btc-updown-5m-1780146300",
+    "total_cost": 21.04,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9691,
+    "pnl": 2.6796,
+    "slug": "btc-updown-5m-1780146600",
+    "total_cost": 83.93,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9394,
+    "pnl": -3.7087,
+    "slug": "btc-updown-5m-1780146900",
+    "total_cost": 60.32,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9752,
+    "pnl": 1.4052,
+    "slug": "btc-updown-5m-1780147200",
+    "total_cost": 55.2,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780147500",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780147800",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9776,
+    "pnl": 0.4517,
+    "slug": "btc-updown-5m-1780148100",
+    "total_cost": 206.56,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9799,
+    "pnl": -1.5577,
+    "slug": "btc-updown-5m-1780148400",
+    "total_cost": 88.17,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.016,
+    "pnl": -0.6626,
+    "slug": "btc-updown-5m-1780148700",
+    "total_cost": 20.32,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.326,
+    "pnl": -6.52,
+    "slug": "btc-updown-5m-1780149000",
+    "total_cost": 6.52,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9795,
+    "pnl": -1.0765,
+    "slug": "btc-updown-5m-1780149300",
+    "total_cost": 187.69,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9711,
+    "pnl": -2.6281,
+    "slug": "btc-updown-5m-1780149600",
+    "total_cost": 79.24,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9729,
+    "pnl": 0.6358,
+    "slug": "btc-updown-5m-1780149900",
+    "total_cost": 225.97,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9775,
+    "pnl": 9.2728,
+    "slug": "btc-updown-5m-1780150200",
+    "total_cost": 187.34,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.0315,
+    "pnl": -0.9848,
+    "slug": "btc-updown-5m-1780150500",
+    "total_cost": 20.63,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.979,
+    "pnl": -1.1797,
+    "slug": "btc-updown-5m-1780150800",
+    "total_cost": 97.79,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9766,
+    "pnl": 2.7726,
+    "slug": "btc-updown-5m-1780151100",
+    "total_cost": 243.84,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9775,
+    "pnl": 2.2392,
+    "slug": "btc-updown-5m-1780151400",
+    "total_cost": 304.77,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.975,
+    "pnl": 20.1733,
+    "slug": "btc-updown-5m-1780151700",
+    "total_cost": 296.44,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9741,
+    "pnl": 18.8786,
+    "slug": "btc-updown-5m-1780152000",
+    "total_cost": 297.73,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9593,
+    "pnl": 3.1163,
+    "slug": "btc-updown-5m-1780152300",
+    "total_cost": 73.49,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9786,
+    "pnl": -0.0732,
+    "slug": "btc-updown-5m-1780152600",
+    "total_cost": 46.68,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780152900",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9475,
+    "pnl": -1.2637,
+    "slug": "btc-updown-5m-1780153200",
+    "total_cost": 97.87,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9789,
+    "pnl": 9.4998,
+    "slug": "btc-updown-5m-1780153500",
+    "total_cost": 217.11,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780153800",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9784,
+    "pnl": -0.5831,
+    "slug": "btc-updown-5m-1780154100",
+    "total_cost": 197.59,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.0145,
+    "pnl": -0.4421,
+    "slug": "btc-updown-5m-1780154400",
+    "total_cost": 20.29,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9804,
+    "pnl": -0.0235,
+    "slug": "btc-updown-5m-1780154700",
+    "total_cost": 20.02,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9771,
+    "pnl": -1.9983,
+    "slug": "btc-updown-5m-1780155000",
+    "total_cost": 101.53,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9774,
+    "pnl": -3.3719,
+    "slug": "btc-updown-5m-1780155300",
+    "total_cost": 79.98,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9744,
+    "pnl": -0.7484,
+    "slug": "btc-updown-5m-1780155600",
+    "total_cost": 297.36,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.97,
+    "pnl": -0.9424,
+    "slug": "btc-updown-5m-1780155900",
+    "total_cost": 20.94,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.886,
+    "pnl": -0.5541,
+    "slug": "btc-updown-5m-1780156200",
+    "total_cost": 20.55,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9774,
+    "pnl": -3.5487,
+    "slug": "btc-updown-5m-1780156500",
+    "total_cost": 40.16,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.3515,
+    "pnl": -7.03,
+    "slug": "btc-updown-5m-1780156800",
+    "total_cost": 7.03,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9657,
+    "pnl": -2.993,
+    "slug": "btc-updown-5m-1780157100",
+    "total_cost": 49.6,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.026,
+    "pnl": -0.8384,
+    "slug": "btc-updown-5m-1780157400",
+    "total_cost": 20.52,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9795,
+    "pnl": -0.5914,
+    "slug": "btc-updown-5m-1780157700",
+    "total_cost": 87.2,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9049,
+    "pnl": -2.5582,
+    "slug": "btc-updown-5m-1780158000",
+    "total_cost": 22.56,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780158300",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9878,
+    "pnl": 0.3294,
+    "slug": "btc-updown-5m-1780158600",
+    "total_cost": 26.73,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.369,
+    "pnl": -7.38,
+    "slug": "btc-updown-5m-1780158900",
+    "total_cost": 7.38,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9788,
+    "pnl": 2.8801,
+    "slug": "btc-updown-5m-1780159200",
+    "total_cost": 304.13,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.8798,
+    "pnl": -2.8891,
+    "slug": "btc-updown-5m-1780159500",
+    "total_cost": 29.95,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9786,
+    "pnl": 7.6517,
+    "slug": "btc-updown-5m-1780159800",
+    "total_cost": 118.96,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9793,
+    "pnl": 1.7886,
+    "slug": "btc-updown-5m-1780160100",
+    "total_cost": 84.82,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9345,
+    "pnl": 1.7712,
+    "slug": "btc-updown-5m-1780160400",
+    "total_cost": 25.29,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9722,
+    "pnl": -1.9894,
+    "slug": "btc-updown-5m-1780160700",
+    "total_cost": 21.99,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9683,
+    "pnl": -3.8873,
+    "slug": "btc-updown-5m-1780161000",
+    "total_cost": 50.5,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9713,
+    "pnl": 3.3413,
+    "slug": "btc-updown-5m-1780161300",
+    "total_cost": 113.27,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9737,
+    "pnl": -1.6771,
+    "slug": "btc-updown-5m-1780161600",
+    "total_cost": 21.68,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9751,
+    "pnl": -1.9608,
+    "slug": "btc-updown-5m-1780161900",
+    "total_cost": 38.57,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9632,
+    "pnl": -1.2429,
+    "slug": "btc-updown-5m-1780162200",
+    "total_cost": 21.24,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9733,
+    "pnl": -0.0002,
+    "slug": "btc-updown-5m-1780162500",
+    "total_cost": 156.61,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9169,
+    "pnl": -2.3071,
+    "slug": "btc-updown-5m-1780162800",
+    "total_cost": 22.31,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9756,
+    "pnl": 1.5332,
+    "slug": "btc-updown-5m-1780163100",
+    "total_cost": 105.08,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9778,
+    "pnl": 9.1686,
+    "slug": "btc-updown-5m-1780163400",
+    "total_cost": 197.44,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780164000",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9762,
+    "pnl": 0.9116,
+    "slug": "btc-updown-5m-1780164300",
+    "total_cost": 236.1,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9719,
+    "pnl": 2.1541,
+    "slug": "btc-updown-5m-1780164600",
+    "total_cost": 74.45,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9789,
+    "pnl": -2.651,
+    "slug": "btc-updown-5m-1780164900",
+    "total_cost": 79.26,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9561,
+    "pnl": -1.8102,
+    "slug": "btc-updown-5m-1780165200",
+    "total_cost": 98.42,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9793,
+    "pnl": -2.1818,
+    "slug": "btc-updown-5m-1780165500",
+    "total_cost": 22.18,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780165800",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9764,
+    "pnl": -4.038,
+    "slug": "btc-updown-5m-1780166100",
+    "total_cost": 261.05,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780166400",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9582,
+    "pnl": -1.6384,
+    "slug": "btc-updown-5m-1780166700",
+    "total_cost": 118.25,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9795,
+    "pnl": -0.7031,
+    "slug": "btc-updown-5m-1780167000",
+    "total_cost": 167.71,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9782,
+    "pnl": -1.1136,
+    "slug": "btc-updown-5m-1780167300",
+    "total_cost": 158.12,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9612,
+    "pnl": 1.05,
+    "slug": "btc-updown-5m-1780167600",
+    "total_cost": 26.01,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9871,
+    "pnl": 1.1161,
+    "slug": "btc-updown-5m-1780167900",
+    "total_cost": 85.49,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9783,
+    "pnl": -0.9675,
+    "slug": "btc-updown-5m-1780168200",
+    "total_cost": 190.5,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9793,
+    "pnl": 4.0787,
+    "slug": "btc-updown-5m-1780168500",
+    "total_cost": 192.53,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9742,
+    "pnl": -2.6782,
+    "slug": "btc-updown-5m-1780168800",
+    "total_cost": 22.68,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9753,
+    "pnl": 17.4247,
+    "slug": "btc-updown-5m-1780169100",
+    "total_cost": 309.59,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9779,
+    "pnl": 0.5413,
+    "slug": "btc-updown-5m-1780169400",
+    "total_cost": 236.07,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9799,
+    "pnl": -1.6676,
+    "slug": "btc-updown-5m-1780169700",
+    "total_cost": 88.28,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9741,
+    "pnl": -1.6425,
+    "slug": "btc-updown-5m-1780170300",
+    "total_cost": 28.7,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.4315,
+    "pnl": -8.63,
+    "slug": "btc-updown-5m-1780170600",
+    "total_cost": 8.63,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9729,
+    "pnl": -2.1737,
+    "slug": "btc-updown-5m-1780170900",
+    "total_cost": 108.78,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9727,
+    "pnl": -0.8395,
+    "slug": "btc-updown-5m-1780171200",
+    "total_cost": 150.37,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9792,
+    "pnl": -2.2794,
+    "slug": "btc-updown-5m-1780171500",
+    "total_cost": 29.34,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9633,
+    "pnl": -1.0642,
+    "slug": "btc-updown-5m-1780171800",
+    "total_cost": 57.67,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9779,
+    "pnl": 1.6956,
+    "slug": "btc-updown-5m-1780172100",
+    "total_cost": 74.91,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780172400",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.0275,
+    "pnl": -0.9029,
+    "slug": "btc-updown-5m-1780172700",
+    "total_cost": 20.55,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9776,
+    "pnl": -1.8093,
+    "slug": "btc-updown-5m-1780173000",
+    "total_cost": 98.42,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.962,
+    "pnl": 21.0333,
+    "slug": "btc-updown-5m-1780173300",
+    "total_cost": 305.98,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9787,
+    "pnl": -4.6892,
+    "slug": "btc-updown-5m-1780173600",
+    "total_cost": 271.3,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.979,
+    "pnl": 2.2398,
+    "slug": "btc-updown-5m-1780173900",
+    "total_cost": 104.37,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9721,
+    "pnl": -0.2616,
+    "slug": "btc-updown-5m-1780174200",
+    "total_cost": 186.87,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.983,
+    "pnl": 0.9598,
+    "slug": "btc-updown-5m-1780174500",
+    "total_cost": 55.65,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9728,
+    "pnl": 19.5258,
+    "slug": "btc-updown-5m-1780174800",
+    "total_cost": 297.08,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9786,
+    "pnl": 1.8513,
+    "slug": "btc-updown-5m-1780175100",
+    "total_cost": 84.76,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 1.0245,
+    "pnl": -0.8429,
+    "slug": "btc-updown-5m-1780175400",
+    "total_cost": 20.49,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.976,
+    "pnl": 0.48,
+    "slug": "btc-updown-5m-1780175700",
+    "total_cost": 19.52,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9709,
+    "pnl": 2.353,
+    "slug": "btc-updown-5m-1780176000",
+    "total_cost": 294.26,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9793,
+    "pnl": 2.4118,
+    "slug": "btc-updown-5m-1780176300",
+    "total_cost": 114.2,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.0,
+    "pnl": 0.0,
+    "slug": "btc-updown-5m-1780176600",
+    "total_cost": 0.0,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9798,
+    "pnl": 2.5597,
+    "slug": "btc-updown-5m-1780176900",
+    "total_cost": 124.45,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9631,
+    "pnl": 25.2848,
+    "slug": "btc-updown-5m-1780177200",
+    "total_cost": 361.73,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9686,
+    "pnl": -2.4565,
+    "slug": "btc-updown-5m-1780177500",
+    "total_cost": 22.46,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9797,
+    "pnl": 9.5207,
+    "slug": "btc-updown-5m-1780177800",
+    "total_cost": 207.49,
+    "winner": null
+  },
+  {
+    "actual_trader_pnl": null,
+    "fills": 0,
+    "pair_cost": 0.9797,
+    "pnl": 4.6697,
+    "slug": "btc-updown-5m-1780178100",
+    "total_cost": 224.86,
+    "winner": null
+  }
+]
