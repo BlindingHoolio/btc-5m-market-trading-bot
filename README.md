@@ -1,10 +1,10 @@
 # BTC 5m Polymarket Maker Bot
 
-[![GitHub](https://img.shields.io/badge/GitHub-codex--trading--ai%2Fpolymarket--trading--bot-blue?logo=github)](https://github.com/codex-trading-ai/polymarket-trading-bot)
+[![GitHub](https://img.shields.io/badge/GitHub-BlindingHoolio%2Fbtc--5m--market--trading--bot-blue?logo=github)](https://github.com/BlindingHoolio/btc-5m-market-trading-bot)
 
 Automated **market-making** bot for Polymarket **Bitcoin Up/Down 5-minute** markets. Built in **TypeScript** (Node.js ≥ 20). Posts resting buy orders on both outcomes, keeps inventory balanced, and targets a combined **pair cost below $1** so matched pairs profit at resolution.
 
-**Repository:** [github.com/codex-trading-ai/polymarket-trading-bot](https://github.com/codex-trading-ai/polymarket-trading-bot)
+**Repository:** [github.com/BlindingHoolio/btc-5m-market-trading-bot](https://github.com/BlindingHoolio/btc-5m-market-trading-bot)
 
 | | |
 |---|---|
@@ -19,8 +19,8 @@ Automated **market-making** bot for Polymarket **Bitcoin Up/Down 5-minute** mark
 ## Quick start
 
 ```bash
-git clone https://github.com/codex-trading-ai/polymarket-trading-bot.git
-cd polymarket-trading-bot
+git clone https://github.com/BlindingHoolio/btc-5m-market-trading-bot.git
+cd btc-5m-market-trading-bot
 npm install
 npm run build
 npm test
@@ -311,8 +311,8 @@ Live startup sequence:
 ## Installation
 
 ```bash
-git clone https://github.com/codex-trading-ai/polymarket-trading-bot.git
-cd polymarket-trading-bot
+git clone https://github.com/BlindingHoolio/btc-5m-market-trading-bot.git
+cd btc-5m-market-trading-bot
 
 npm install
 npm run build
