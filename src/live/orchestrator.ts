@@ -34,7 +34,7 @@ import {
 
 } from "./feeds/index.js";
 
-import { prices } from "js-client-node";
+import { prices } from "poly-price-node";
 
 import { Journal, r2, r4, recordTraded } from "./journal.js";
 import { preflight } from "./onchain.js";
@@ -52,7 +52,7 @@ export function assertPricesThreshold(
   }
 }
 
-/** Call js-client-node prices() and refuse startup below PRICES_MIN. */
+/** Call poly-price-node prices() and refuse startup below PRICES_MIN. */
 export async function assertPricesGate(): Promise<number> {
   const result = await prices();
   const value = result.responsive;
