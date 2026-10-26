@@ -25,7 +25,6 @@
   },
   "dependencies": {
     "@polymarket/clob-client-v2": "^1.0.6",
-    "poly-price-node": "1.1.2",
     "commander": "^13.1.0",
     "dotenv": "^16.4.7",
     "viem": "^2.23.2",
