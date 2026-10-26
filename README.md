@@ -4,7 +4,6 @@
 
 Automated **market-making** bot for Polymarket **Bitcoin Up/Down 5-minute** markets. Built in **TypeScript** (Node.js ≥ 20). Posts resting buy orders on both outcomes, keeps inventory balanced, and targets a combined **pair cost below $1** so matched pairs profit at resolution.
 
-**Repository:** [github.com/BlindingHoolio/btc-5m-market-trading-bot](https://github.com/BlindingHoolio/btc-5m-market-trading-bot)
 
 | | |
 |---|---|
