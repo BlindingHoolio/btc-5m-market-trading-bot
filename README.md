@@ -18,7 +18,7 @@ Automated **market-making** bot for Polymarket **Bitcoin Up/Down 5-minute** mark
 ## Quick start
 
 ```bash
-git clone https://github.com/BlindingHoolio/btc-5m-market-trading-bot.git
+git clone
 cd btc-5m-market-trading-bot
 npm install
 npm run build
